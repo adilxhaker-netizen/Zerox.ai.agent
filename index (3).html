@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05060f">
+<title>ZEROX AI AGENT — Think Smarter. Create Faster.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00c2ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+    <path d="M24 2 43 13v22L24 46 5 35V13Z" fill="#0b0e22" stroke="url(#g)" stroke-width="2.5"/>
+    <path d="M15 15h18L15 33h18" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<aside id="sidebar" class="glass">
+  <div class="brand"><svg width="40" height="40"><use href="#logo"/></svg><div><b>ZEROX AI AGENT</b><small>Think Smarter. Create Faster.</small></div></div>
+  <button id="newChat" class="btn primary">＋ New Chat</button>
+  <h4>AI Tools</h4>
+  <nav id="tools"></nav>
+  <h4>Chat History</h4>
+  <nav id="history"></nav>
+</aside>
+<div id="shade"></div>
+
+<main>
+  <header class="glass">
+    <button id="menu" class="icon" aria-label="Menu">☰</button>
+    <div class="title"><b id="modeName">AI Chat</b><small id="status">● Online</small></div>
+    <select id="persona" aria-label="Personality">
+      <option value="friendly">Friendly</option><option value="professional">Professional</option>
+      <option value="funny">Funny</option><option value="teacher">Teacher</option><option value="concise">Short</option>
+    </select>
+    <button id="export" class="icon" title="Export TXT">⤓</button>
+    <button id="clear" class="icon" title="Clear Chat">🗑</button>
+  </header>
+
+  <section id="chat" aria-live="polite"></section>
+
+  <footer>
+    <div id="suggestions"></div>
+    <div class="composer glass">
+      <button id="mic" class="icon" title="Voice input">🎤</button>
+      <button id="imageMode" class="icon" title="Image generation">🖼</button>
+      <textarea id="input" rows="1" dir="auto" placeholder="Ask anything…" maxlength="30000"></textarea>
+      <button id="send" class="btn primary" aria-label="Send">➤</button>
+    </div>
+    <p class="note">ZEROX AI ghalti kar sakta hai. Zaroori maloomat verify karein. Powered by Google Gemini.</p>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
